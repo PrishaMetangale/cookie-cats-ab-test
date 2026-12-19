@@ -7,7 +7,7 @@ and recorded whether each one came back 1 day and 7 days after installing.
 Data: real test results published by Tactile Entertainment (the game's developer) for DataCamp's
 Mobile Games A/B Testing project. `src/get_data.py` downloads a copy and checks the row count.
 
-## Result
+## result
 
 | | gate at 30 | gate at 40 |
 |---|---|---|
@@ -21,7 +21,7 @@ interval for the gap 0.3 to 1.3 points). That's about 800 fewer players still ar
 
 ![gap](reports/retention_gap.png)
 
-## Checks
+## checks
 
 - The split isn't 50/50. 49.6% vs 50.4% sounds close, but with 90k players it's unlikely to be chance
   (p = 0.009). I'd ask how players were assigned before running the next test.

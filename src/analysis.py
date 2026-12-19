@@ -24,6 +24,8 @@ def boot_diff(d, col, n=2000, seed=1):
 
 def main():
     d = pd.read_csv(ROOT / "data" / "cookie_cats.csv")
+    # print(d.head())
+    # print(d.describe())
 
     counts = d.version.value_counts()
     print(counts, (counts / len(d)).round(3))
